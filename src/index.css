@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Styles globaux repris de la maquette */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background: #f7f8fc;
+    color: #1e293b;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Curseur indigo, identique a la maquette */
+  input[type='range'] {
+    accent-color: #4f46e5;
+    height: 6px;
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  /* Accessibilite : focus clavier toujours visible (critere PFE) */
+  .focus-ring:focus-visible {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 2px;
+  }
+}
